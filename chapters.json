@@ -1,0 +1,112 @@
+[
+  {
+    "title": "01 · Cracking the Oyster",
+    "file": "chapters/01.md",
+    "part": "Part I · Preliminaries"
+  },
+  {
+    "title": "02 · Aha! Algorithms",
+    "file": "chapters/02.md",
+    "part": "Part I · Preliminaries"
+  },
+  {
+    "title": "03 · Data Structures Programs",
+    "file": "chapters/03.md",
+    "part": "Part I · Preliminaries"
+  },
+  {
+    "title": "04 · Writing Correct Programs",
+    "file": "chapters/04.md",
+    "part": "Part I · Preliminaries"
+  },
+  {
+    "title": "05 · A Small Matter of Programming",
+    "file": "chapters/05.md",
+    "part": "Part I · Preliminaries"
+  },
+  {
+    "title": "06 · Perspective on Performance",
+    "file": "chapters/06.md",
+    "part": "Part II · Performance"
+  },
+  {
+    "title": "07 · The Back of the Envelope",
+    "file": "chapters/07.md",
+    "part": "Part II · Performance"
+  },
+  {
+    "title": "08 · Algorithm Design Techniques",
+    "file": "chapters/08.md",
+    "part": "Part II · Performance"
+  },
+  {
+    "title": "09 · Code Tuning",
+    "file": "chapters/09.md",
+    "part": "Part II · Performance"
+  },
+  {
+    "title": "10 · Squeezing Space",
+    "file": "chapters/10.md",
+    "part": "Part II · Performance"
+  },
+  {
+    "title": "11 · Sorting",
+    "file": "chapters/11.md",
+    "part": "Part III · The Product"
+  },
+  {
+    "title": "12 · A Sample Problem",
+    "file": "chapters/12.md",
+    "part": "Part III · The Product"
+  },
+  {
+    "title": "13 · Searching",
+    "file": "chapters/13.md",
+    "part": "Part III · The Product"
+  },
+  {
+    "title": "14 · Heaps",
+    "file": "chapters/14.md",
+    "part": "Part III · The Product"
+  },
+  {
+    "title": "15 · Strings of Pearls",
+    "file": "chapters/15.md",
+    "part": "Part III · The Product"
+  },
+  {
+    "title": "Epilog to the first edition: keep a design notebook",
+    "file": "chapters/epilog-1.md",
+    "part": "Epilogs"
+  },
+  {
+    "title": "Epilog to the second edition: revisit an old decision",
+    "file": "chapters/epilog-2.md",
+    "part": "Epilogs"
+  },
+  {
+    "title": "Appendix 1: An algorithm selection map",
+    "file": "chapters/appendix-1.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix 2: An original estimation quiz",
+    "file": "chapters/appendix-2.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix 3: Model cost before tuning",
+    "file": "chapters/appendix-3.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix 4: A code-tuning decision checklist",
+    "file": "chapters/appendix-4.md",
+    "part": "Appendices"
+  },
+  {
+    "title": "Appendix 5: C++ interfaces for searching",
+    "file": "chapters/appendix-5.md",
+    "part": "Appendices"
+  }
+]
